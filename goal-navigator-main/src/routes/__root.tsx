@@ -62,8 +62,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "GoalSet — Goal Setting & Tracking Portal" },
       { property: "og:description", content: "Enterprise performance management portal for employee goals, approvals, and quarterly check-ins." },
       { name: "twitter:description", content: "Enterprise performance management portal for employee goals, approvals, and quarterly check-ins." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/fe100b25-8754-453d-8ae4-dd8d673104c9/id-preview-bc2be4c9--adb943b2-7ad1-465e-95dd-bbc59c60ed09.lovable.app-1779022965289.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/fe100b25-8754-453d-8ae4-dd8d673104c9/id-preview-bc2be4c9--adb943b2-7ad1-465e-95dd-bbc59c60ed09.lovable.app-1779022965289.png" },
+
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:type", content: "website" },
     ],
